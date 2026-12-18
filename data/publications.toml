@@ -1,0 +1,332 @@
+# Publication list for https://amchagas.github.io
+#
+# After editing, run:  uv run scripts/publications.py build
+#
+# Each [[publication]] has:
+#   year      number
+#   type      "article", "thesis", "other" (preprints, reports, talks, data) or "conference"
+#   title     as published
+#   authors   list of names; any name containing "Chagas" is shown in bold
+#   venue     journal, repository or conference
+#   details   optional: volume(issue): pages
+#   doi       optional, without https://doi.org/
+#   url       optional, used when there is no DOI
+#   featured  optional: true to list it under "Selected publications" on the home page
+#   lang      optional: language of the title, "en" (default) or "pt"
+#
+# Entries are shown newest first; entries from the same year keep the order below.
+# `uv run scripts/publications.py add DOI` appends new entries at the end of this file.
+
+# DOIs that `check` should not report: preprints and earlier versions of papers that
+# are listed below in their published form, and duplicate repository versions.
+ignore_dois = [
+  "10.7554/eLife.95209.1",            # microRNA paper, reviewed preprint v1
+  "10.7554/eLife.95209.2",            # microRNA paper, reviewed preprint v2
+  "10.1101/2024.01.24.577117",        # microRNA paper, bioRxiv
+  "10.1101/2022.03.21.485129",        # PiSpy, bioRxiv
+  "10.1101/2020.03.10.986000",        # LED Zappelin', bioRxiv
+  "10.20944/preprints202003.0362.v1", # COVID-19 open hardware, Preprints.org
+  "10.31219/osf.io/uh682",            # Haves and have nots, OSF preprint
+  "10.17605/osf.io/kz68d",            # Haves and have nots, OSF project
+  "10.1101/122812",                   # The €100 lab, bioRxiv
+  "10.5281/zenodo.2643308",           # Designing Open Hardware, Zenodo version DOI
+  "10.5281/zenodo.5071349",           # OLS-3 talks, Zenodo version DOI
+  "10.5281/zenodo.4510322",           # PhD thesis, Zenodo version DOI
+]
+
+[[publication]]
+year = 2026
+type = "article"
+title = "BeeHive: a flexible open electronics platform for controlling research equipment and teaching electronics principles"
+authors = ["I. Sobianin", "M. Roald-Arbøl", "S. G. Ngotho", "L. Ellison", "I. F. Riad", "S. Al Balushi", "A. Carriero", "M. B. Spector", "E. Vignal", "C. L. Perinetti", "M. Eley", "M. Cozan", "C. Demirbatir", "S. E. Dominiak", "E. Moubarak", "F. Janiak", "G. Kemenes", "L. Lagnado", "S. Schröder", "T. Nowotny", "S. King", "T. Baden", "M. Maravall", "A. Maia Chagas"]
+venue = "Royal Society Open Science"
+details = "13(11): 261684"
+doi = "10.1098/rsos.261684"
+featured = true
+
+[[publication]]
+year = 2025
+type = "article"
+title = "APOE4 and sedentary lifestyle synergistically impair neurovascular function in the visual cortex of awake mice"
+authors = ["S. Anderle", "O. Bonnar", "J. Henderson", "K. Shaw", "A. Maia Chagas", "L. McMullan", "A. Webber", "K. McGowan", "S. L. King", "C. N. Hall"]
+venue = "Communications Biology"
+details = "8(1): 144"
+doi = "10.1038/s42003-025-07585-z"
+
+[[publication]]
+year = 2024
+type = "article"
+title = "Reproducible supervised learning-assisted classification of spontaneous synaptic waveforms with Eventer"
+authors = ["G. Winchester", "O. G. Steele", "S. Liu", "A. Maia Chagas", "W. Aziz", "A. C. Penn"]
+venue = "Frontiers in Neuroinformatics"
+details = "18: 1427642"
+doi = "10.3389/fninf.2024.1427642"
+
+[[publication]]
+year = 2024
+type = "article"
+title = "A microRNA that controls the emergence of embryonic movement"
+authors = ["J. A. Menzies", "A. Maia Chagas", "T. Baden", "C. R. Alonso"]
+venue = "eLife"
+details = "13: RP95209"
+doi = "10.7554/eLife.95209"
+
+[[publication]]
+year = 2024
+type = "article"
+title = "Setting up a state‐of‐the‐art laboratory in resource limited settings: A case study of the biomedical science research and training centre in Northeast Nigeria"
+authors = ["M. B. Isah", "Z. Muhammad", "M. M. Lawan", "A. I. Alkhamis", "B. W. Goni", "S. S. Oakley", "K. Marshall", "R. Hartig", "I. S. Raouf", "T. Yoshimatsu", "A. Maia Chagas", "M. B. Maina"]
+venue = "European Journal of Neuroscience"
+details = "59(7): 1681-1695"
+doi = "10.1111/ejn.16260"
+
+[[publication]]
+year = 2023
+type = "article"
+title = "Development and implementation of a significantly low-cost 3D bioprinter using recycled scrap material"
+authors = ["J. F. Gomes Gama", "E. A. Dias", "R. M. G. Aguiar Coelho", "A. Maia Chagas", "J. Aguiar Coelho Neto", "L. A. Alves"]
+venue = "Frontiers in Bioengineering and Biotechnology"
+details = "11: 1108396"
+doi = "10.3389/fbioe.2023.1108396"
+
+[[publication]]
+year = 2023
+type = "article"
+title = "Using Open Neuroscience to Advance Equity in the Pedagogy and Research Infrastructure in Colleges/Universities Still Financially Impacted by COVID-19: The Emergence of Global Resource Network Aimed at Integrating Neuroscience and Society"
+authors = ["A. Maia Chagas", "T. Canli", "D. Ziadlou", "P. M. Forlano", "S. Samaddar", "E. Chua", "K. A. Baskerville", "K. Poon", "L. S. Neuwirth"]
+venue = "Journal of Undergraduate Neuroscience Education"
+details = "21(2): e2-e7"
+doi = "10.59390/JVIC5712"
+
+[[publication]]
+year = 2022
+type = "article"
+title = "PiSpy: An affordable, accessible, and flexible imaging platform for the automated observation of organismal biology and behavior"
+authors = ["B. I. Morris", "M. J. Kittredge", "B. Casey", "O. Meng", "A. Maia Chagas", "M. Lamparter", "T. Thul", "G. M. Pask"]
+venue = "PLOS ONE"
+details = "17(10): e0276652"
+doi = "10.1371/journal.pone.0276652"
+
+[[publication]]
+year = 2022
+type = "article"
+title = "Bypassing shortages of personal protective equipment in low-income settings using local production and open source tools"
+authors = ["R. O. Folarin", "M. B. Maina", "A. K. Akinbo", "T. I. Runsewe-Abiodun", "O. A. Ogundahunsi", "A. A. Adedeji", "A. Maia Chagas"]
+venue = "PLOS Biology"
+details = "20(5): e3001658"
+doi = "10.1371/journal.pbio.3001658"
+
+[[publication]]
+year = 2020
+type = "article"
+title = "LED Zappelin’: An open source LED controller for arbitrary spectrum visual stimulation and optogenetics during 2-photon imaging"
+authors = ["M. Zimmermann", "A. Maia Chagas", "P. Bartel", "S. Pop", "L. Prieto-Godino", "T. Baden"]
+venue = "HardwareX"
+details = "8: e00127"
+doi = "10.1016/j.ohx.2020.e00127"
+
+[[publication]]
+year = 2020
+type = "article"
+title = "TReND in Africa: Toward a Truly Global (Neuro)science Community"
+authors = ["T. Baden", "M. B. Maina", "A. Maia Chagas", "Y. G. Mohammed", "T. O. Auer", "A. Silbering", "L. von Tobel", "M. Pertin", "R. Hartig", "J. Aleksic", "I. Akinrinade", "M. A. Awadelkareem", "A. Koumoundourou", "A. Jones", "F. Arieti", "A. Beale", "D. Münch", "S. C. Salek", "S. Yusuf", "L. L. Prieto-Godino"]
+venue = "Neuron"
+details = "107(3): 412-416"
+doi = "10.1016/j.neuron.2020.06.026"
+
+[[publication]]
+year = 2020
+type = "article"
+title = "Leveraging open hardware to alleviate the burden of COVID-19 on global health systems"
+authors = ["A. Maia Chagas", "J. C. Molloy", "L. L. Prieto-Godino", "T. Baden"]
+venue = "PLOS Biology"
+details = "18(4): e3000730"
+doi = "10.1371/journal.pbio.3000730"
+featured = true
+
+[[publication]]
+year = 2020
+type = "article"
+title = "The temporal structure of the inner retina at a single glance"
+authors = ["Z. Zhao", "D. A. Klindt", "A. Maia Chagas", "K. P. Szatko", "L. Rogerson", "D. A. Protti", "C. Behrens", "D. Dalkara", "T. Schubert", "M. Bethge", "K. Franke", "P. Berens", "A. S. Ecker", "T. Euler"]
+venue = "Scientific Reports"
+details = "10(1): 4399"
+doi = "10.1038/s41598-020-60214-z"
+
+[[publication]]
+year = 2019
+type = "article"
+title = "An arbitrary-spectrum spatial visual stimulator for vision research"
+authors = ["K. Franke", "A. Maia Chagas", "Z. Zhao", "M. J. Zimmermann", "P. Bartel", "Y. Qiu", "K. P. Szatko", "T. Baden", "T. Euler"]
+venue = "eLife"
+details = "8: e48779"
+doi = "10.7554/eLife.48779"
+
+[[publication]]
+year = 2018
+type = "article"
+title = "Building and hacking open source hardware"
+authors = ["S. Monachino", "E. J. McDermott", "A. Maia Chagas"]
+venue = "Research Ideas and Outcomes"
+details = "4: e31701"
+doi = "10.3897/rio.4.e31701"
+
+[[publication]]
+year = 2018
+type = "article"
+title = "Haves and have nots must find a better way: The case for open scientific hardware"
+authors = ["A. Maia Chagas"]
+venue = "PLOS Biology"
+details = "16(9): e3000014"
+doi = "10.1371/journal.pbio.3000014"
+featured = true
+
+[[publication]]
+year = 2017
+type = "article"
+title = "The €100 lab: A 3D-printable open-source platform for fluorescence microscopy, optogenetics, and accurate temperature control during behaviour of zebrafish, Drosophila, and Caenorhabditis elegans"
+authors = ["A. Maia Chagas", "L. L. Prieto-Godino", "A. B. Arrenberg", "T. Baden"]
+venue = "PLOS Biology"
+details = "15(7): e2002702"
+doi = "10.1371/journal.pbio.2002702"
+featured = true
+
+[[publication]]
+year = 2015
+type = "article"
+title = "Open Labware: 3-D Printing Your Own Lab Equipment"
+authors = ["T. Baden", "A. Maia Chagas", "G. Gage", "T. Marzullo", "L. L. Prieto-Godino", "T. Euler"]
+venue = "PLOS Biology"
+details = "13(3): e1002086"
+doi = "10.1371/journal.pbio.1002086"
+featured = true
+
+[[publication]]
+year = 2013
+type = "article"
+title = "Beyond GLMs: A Generative Mixture Modeling Approach to Neural System Identification"
+authors = ["L. Theis", "A. Maia Chagas", "D. Arnstein", "C. Schwarz", "M. Bethge"]
+venue = "PLoS Computational Biology"
+details = "9(11): e1003356"
+doi = "10.1371/journal.pcbi.1003356"
+
+[[publication]]
+year = 2013
+type = "article"
+title = "Functional analysis of ultra high information rates conveyed by rat vibrissal primary afferents"
+authors = ["A. Maia Chagas", "L. Theis", "B. Sengupta", "M. C. Stüttgen", "M. Bethge", "C. Schwarz"]
+venue = "Frontiers in Neural Circuits"
+details = "7"
+doi = "10.3389/fncir.2013.00190"
+
+[[publication]]
+year = 2012
+type = "article"
+title = "Impaired c-Fos and Polo-Like Kinase 2 Induction in the Limbic System of Fear-conditioned α-Synuclein Transgenic Mice"
+authors = ["H. Schell", "C. Boden", "A. Maia Chagas", "P. J. Kahle"]
+venue = "PLoS ONE"
+details = "7(11): e50245"
+doi = "10.1371/journal.pone.0050245"
+
+[[publication]]
+year = 2020
+type = "thesis"
+title = "Open Neuroscience: Challenging scientific barriers with open source hardware"
+authors = ["A. Maia Chagas"]
+venue = "PhD thesis, University of Tübingen"
+doi = "10.5281/zenodo.4510321"
+
+[[publication]]
+year = 2024
+type = "other"
+title = "Open Hardware Makers, A Training Program For Developing Open Science Hardware"
+authors = ["L. Saul", "A. Maia Chagas"]
+venue = "Cassyni"
+doi = "10.52843/cassyni.p13zcd"
+
+[[publication]]
+year = 2024
+type = "other"
+title = "Benefícios da Ciência aberta e Open Hardware para o avanço da ciência"
+authors = ["A. Maia Chagas"]
+venue = "Zenodo"
+doi = "10.5281/zenodo.10868266"
+lang = "pt"
+
+[[publication]]
+year = 2023
+type = "other"
+title = "What is Open Source Hardware: a Primer from UKRN"
+authors = ["UK Reproducibility Network", "P.-Y. Hsing", "J. C. Arancio", "J. Stirling", "A. Maia Chagas"]
+venue = "OSF Preprints"
+doi = "10.31219/osf.io/shv4y"
+
+[[publication]]
+year = 2021
+type = "other"
+title = "Mini Talks/Videos about Open Science from OLS-3 Cohort"
+authors = ["M. Sharan", "E. Tsang", "Y. Yehudi", "B. Batut", "C. Martinez", "H. Rasche", "H. Ye", "E. Plomp", "A. Maia Chagas", "G. Aitkenhead", "S. Lwai", "O. Smith", "E. A. Harris", "T. Mboa", "A. Holinski", "Zulidyana Rusnalasari", "Nelsy Mtsweni", "R. Mosbergen", "I. Puebla", "S. Markham", "N. P. C. Hong", "L. Teytelman", "B. Almarzouq", "A. Van Der Walt"]
+venue = "Zenodo"
+doi = "10.5281/zenodo.5071348"
+
+[[publication]]
+year = 2019
+type = "other"
+title = "Designing Open Hardware for 21st century science"
+authors = ["A. Maia Chagas"]
+venue = "Zenodo"
+doi = "10.5281/zenodo.2643307"
+
+[[publication]]
+year = 2017
+type = "other"
+title = "Implementation of a Novel Educational Course to Teach 3D Printing, Circuit Design, and Programming to PhD Candidates in Nigeria"
+authors = ["A. M. Quinn", "B. Paffhausen", "A. Maia Chagas"]
+venue = "SocArXiv"
+doi = "10.31235/osf.io/pyh2r"
+
+# Conference contributions: no DOIs, taken from Google Scholar (December 2026).
+
+[[publication]]
+year = 2023
+type = "conference"
+title = "An empirical assessment of Open Hardware practices in the academic community and their policy implications"
+authors = ["A. Maia Chagas", "A. H. Abdo"]
+venue = "Eu-SPRI Annual Conference"
+
+[[publication]]
+year = 2022
+type = "conference"
+title = "An empirical assessment of the evolution of Open Hardware documentation practices in the academic community"
+authors = ["A. Maia Chagas", "H. Nashid", "A. H. Abdo"]
+venue = "4S-ESOCITE joint meeting"
+
+[[publication]]
+year = 2022
+type = "conference"
+title = "Does exercise modify neurovascular coupling in APOE4 mice?"
+authors = ["S. Anderle", "K. Shaw", "O. Bonnar", "A. Maia Chagas", "J. Henderson", "H. Trewhitt", "L. Bell", "et al."]
+venue = "Journal of Cerebral Blood Flow and Metabolism"
+details = "42(1 suppl): 99"
+
+[[publication]]
+year = 2022
+type = "conference"
+title = "Accessible and highly-collaborative chemosensory science"
+authors = ["R. Hartig", "H. Nguyen", "O. Braimah", "A. Maia Chagas", "L. Prieto-Godino", "V. Parma"]
+venue = "Chemical Senses"
+details = "47"
+
+[[publication]]
+year = 2018
+type = "conference"
+title = "First advanced open labware workshop and 3D printed solutions for research challenges in Africa"
+authors = ["S. Smith", "K. Land", "L. Bezuidenhout", "A. Maia Chagas"]
+venue = "19th Annual International RAPDASA Conference"
+
+[[publication]]
+year = 2011
+type = "conference"
+title = "LNP analysis of primary whisker afferents"
+authors = ["D. Arnstein", "L. Theis", "A. Maia Chagas", "M. Bethge", "C. Schwarz"]
+venue = "12th Conference of Junior Neuroscientists of Tübingen (NeNA 2011)"

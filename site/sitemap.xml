@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://amchagas.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/publications/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/publications/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/pt/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/publications/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/publications/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/prisma/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/prisma/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/pt/prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/prisma/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/prisma/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/cv/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/cv/"/>
+  </url>
+  <url>
+    <loc>https://amchagas.github.io/pt/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amchagas.github.io/cv/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amchagas.github.io/pt/cv/"/>
+  </url>
+</urlset>

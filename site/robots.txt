@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amchagas.github.io/sitemap.xml
