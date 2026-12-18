@@ -2,9 +2,10 @@
 
 ## Status
 
-First version built on 2026-12-17 and pushed on 2026-12-18 (ceeedda). Its deploy failed
-because of a GitHub bug (actions/deploy-pages#451: deploy runs before the artifact is listed).
-The workflow was split into build and deploy jobs; that fix is not yet committed or deployed.
+Live since 2026-12-18 (8393a41). The first deploy failed because of a GitHub bug
+(actions/deploy-pages#451: deploy runs before the artifact is listed); splitting the workflow
+into build and deploy jobs fixed it. The Plausible snippet was then replaced with the
+site-specific one from the Plausible dashboard (not yet pushed).
 
 - Done: plain HTML/CSS site in `site/` (English at the root, Portuguese under `/pt/`):
   home, publications, Prisma Science and CV pages, a 404 page and a redirect from the old `/about/`.
@@ -12,8 +13,8 @@ The workflow was split into build and deploy jobs; that fix is not yet committed
 - Done: publication list (34 entries) in `data/publications.toml`, rendered by
   `scripts/publications.py`, built from ORCID, Google Scholar and Crossref.
 - Done: GitHub Actions workflow `.github/workflows/pages.yml` that deploys `site/`.
-- Left: commit and push the workflow fix, check that the deploy succeeds and the live site
-  works, then the open decisions and checks below.
+- Left: push the new Plausible snippet and check that visits show up in the dashboard,
+  then the open decisions and checks below.
 
 ## Goal
 
@@ -48,9 +49,6 @@ Andre's original request (moved here from CLAUDE.md on 2026-12-17, verbatim):
 
 ## Open decisions
 
-- Plausible: the pages load the standard `plausible.io/js/script.js` snippet with
-  `data-domain="amchagas.github.io"`. Confirm the site exists in the Plausible account, or replace
-  the snippet with the one the dashboard gives (newer accounts get a site-specific script), or remove it.
 - ORCID lists Sussex employment as Research Bioengineer (2019–2022) and Scientific Officer (2022–2025);
   the old cv.md, which the CV page follows, has Scientific Officer in Bioengineering 2019–2025. Which is right?
 - Positions between the MSc (2012) and Sussex (2019) are not on the CV; ORCID has Tübingen 2010–2015 without a role.

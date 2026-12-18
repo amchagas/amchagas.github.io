@@ -31,7 +31,9 @@ academic audience and also presents Prisma Science, his company. Current work is
 - Public contact email: info@prismascience.net (Prisma's). Do not publish a personal address.
 - Social links: GitHub amchagas, Bluesky iamchagas.bsky.social, Mastodon @amchagas@neuromatch.social
   (`rel="me"`), Instagram @amchagas, LinkedIn amaiachagas; Prisma: prismascience.net, Instagram @prismascience.
-- Analytics: Plausible, `data-domain="amchagas.github.io"`, on every page except 404 and the redirect.
+- Analytics: Plausible, with the site-specific snippet from the Plausible dashboard
+  (`plausible.io/js/pa-….js` plus a `plausible.init()` block) just before `</head>` on every
+  page except 404 and the redirect. Copy it from an existing page when adding one.
 - Deploy: `.github/workflows/pages.yml` on push to `master`; the Pages source must be "GitHub Actions".
 - Preview locally: `uv run --no-project python -m http.server -d site 8000`, then open http://localhost:8000.
 - Licences: text CC-BY-4.0, code GPL-3.0-or-later, font OFL-1.1; photos and the Prisma logo are not licensed.
