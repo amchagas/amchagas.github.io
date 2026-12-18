@@ -2,7 +2,9 @@
 
 ## Status
 
-First version built on 2026-12-17, not yet committed or deployed.
+First version built on 2026-12-17 and pushed on 2026-12-18 (ceeedda). Its deploy failed
+because of a GitHub bug (actions/deploy-pages#451: deploy runs before the artifact is listed).
+The workflow was split into build and deploy jobs; that fix is not yet committed or deployed.
 
 - Done: plain HTML/CSS site in `site/` (English at the root, Portuguese under `/pt/`):
   home, publications, Prisma Science and CV pages, a 404 page and a redirect from the old `/about/`.
@@ -10,7 +12,8 @@ First version built on 2026-12-17, not yet committed or deployed.
 - Done: publication list (34 entries) in `data/publications.toml`, rendered by
   `scripts/publications.py`, built from ORCID, Google Scholar and Crossref.
 - Done: GitHub Actions workflow `.github/workflows/pages.yml` that deploys `site/`.
-- Left: the open decisions and checks below, then commit, push, and check the live site.
+- Left: commit and push the workflow fix, check that the deploy succeeds and the live site
+  works, then the open decisions and checks below.
 
 ## Goal
 
